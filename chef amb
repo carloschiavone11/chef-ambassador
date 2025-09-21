@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chef Ambassador - Darkitchen</title>
+<style>
+body { font-family: Arial, sans-serif; background: #fff7f0; color: #333; margin: 0; padding: 0; line-height: 1.6; }
+header { background: #ff6600; color: white; padding: 40px 20px; text-align: center; }
+header h1 { margin: 0; font-size: 2.8em; }
+main { padding: 40px 20px; max-width: 1000px; margin: auto; }
+section { margin-bottom: 50px; }
+h2 { color: #e85c00; font-size: 1.8em; }
+p, li { font-size: 1.1em; }
+ul { padding-left: 20px; }
+.cta { background: #e85c00; color: white; padding: 20px; text-align: center; border-radius: 8px; font-size: 1.2em; }
+.cta a { color: white; font-weight: bold; text-decoration: underline; }
+footer { background: #333; color: #fff; text-align: center; padding: 30px; margin-top: 60px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Chef Ambassador</h1>
+<p>A digital program to bring traditional dishes from around the world into Italian culinary schools</p>
+</header>
+<main>
+<section>
+<h2>🌍 What is Chef Ambassador?</h2>
+<p>
+Chef Ambassador is an initiative by <strong>Darkitchen.it</strong> that allows <strong>embassies</strong> to digitally teach the iconic dishes of their national cuisine to students in <strong>Italian culinary schools</strong> via video tutorials or online classes.
+</p>
+<p>
+Once learned, the students prepare the dish, which is then sold across Italy through the Darkitchen food delivery network.
+</p>
+</section>
+
+
+<section>
+<h2>🚀 How does it work?</h2>
+<ul>
+<li>The embassy proposes a symbolic dish from its country.</li>
+<li>A video tutorial or Zoom class is used to teach the students.</li>
+<li>The school prepares the dish and submits photos/videos for remote approval.</li>
+<li>Upon approval, the dish is distributed throughout Italy via the Darkitchen network.</li>
+</ul>
+</section>
+
+
+<section>
+<h2>🎯 Why participate?</h2>
+<ul>
+<li><strong>Cultural diplomacy</strong> – Promote your country through a symbolic dish visible nationwide.</li>
+<li><strong>Education</strong> – Help students learn authentic international recipes and techniques.</li>
+<li><strong>Social impact</strong> – Support a fair and educational food delivery model accessible to all.</li>
+</ul>
+</section>
+
+
+<section class="cta">
+<p>📩 Want to propose a dish as an Embassy?</p>
+<p>Email us at: <a href="mailto:chef@darkitchen.it">chef@darkitchen.it</a></p>
+</section>
+</main>
+<footer>
+<p>© 2025 Darkitchen.it — Powered by Italian Culinary Schools</p>
+</footer>
+</body>
+</html>
